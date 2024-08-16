@@ -10,7 +10,7 @@ Option 2. You may fool your PS4 controller. If you pair a PS4c with any device l
 
 1. Pair the PS4c with your phone(or other device).
 2. Find out the BT address of your device and write it down. [Example for Iphone](https://www.youtube.com/watch?v=3Qzb0V_7gJM)
-3. Run the PS4RC in configuration mode and set change the `bt_address` property. Follow the instructions here.
+3. Run the PS4RC in configuration mode and change the `bt_address` property. [Follow the instructions here](https://github.com/serg-bloim/ps4rc/wiki/Configuration-mode).
 4. Restart PS4RC in normal mode and make sure it prints the correct BT address.
 5. On the device where you took the address from, turn Bluetooth off so you don't have interference.
 6. Turn on the PS4c and check that it connected to PS4RC module. PS4c should have a colored LED on(some color except white) when it's connected.
