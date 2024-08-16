@@ -6,4 +6,12 @@ Currently a pairing process is not implemented, but there is a workaround how to
 
 Option 1. Use a program called SixaxisPairTool. It allows to set a BT address into PS4c. You can get/set the address in a file `StaticConfig.h` in the sources.
 
-Option 2. You may pair a PS4c with your phone(or other device), then copy its address and replace in `StaticConfig.h`. Then after you compile and upload it to ESP32, it will carry this address. I tested this method on my old Android phone and it works just fine. The only thing is to make sure, you don't take that device enabled near to where you use PS4c with ESP32 to fly a model. I don't know how PS4c would react if it sees two devices with the same address.
+Option 2. You may fool your PS4 controller. If you pair a PS4c with any device like a phone, a tablet or PC, it will remember the address of the device and will allow this address to connect in the future. The important part here is the address, device may be different and we are going to exploit it.
+
+1. Pair the PS4c with your phone(or other device).
+2. Find out the BT address of your device and write it down. [Example for Iphone](https://www.youtube.com/watch?v=3Qzb0V_7gJM)
+3. Run the PS4RC in configuration mode and set change the `bt_address` property. Follow the instructions here.
+4. Restart PS4RC in normal mode and make sure it prints the correct BT address.
+5. On the device where you took the address from, turn Bluetooth off so you don't have interference.
+6. Turn on the PS4c and check that it connected to PS4RC module. PS4c should have a colored LED on(some color except white) when it's connected.
+
