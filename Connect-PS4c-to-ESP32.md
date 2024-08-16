@@ -6,7 +6,7 @@ Currently a pairing process is not implemented, but there is a workaround how to
 
 Option 1. Use a program called SixaxisPairTool. It allows to set a BT address into PS4c. You can get/set the address in a file `StaticConfig.h` in the sources.
 
-Option 2. You may fool your PS4 controller. If you pair a PS4c with any device like a phone, a tablet or PC, it will remember the address of the device and will allow this address to connect in the future. The important part here is the address, device may be different and we are going to exploit it.
+Option 2. You may fool your PS4 controller. If you pair a PS4c with any device like a phone, a tablet or PC, it will remember the address of that device and will allow this address to connect in the future. The important part here is the address, device may be different and we are going to exploit it.
 
 1. Pair the PS4c with your phone(or other device).
 2. Find out the BT address of your device and write it down. [Example for Iphone](https://www.youtube.com/watch?v=3Qzb0V_7gJM)
