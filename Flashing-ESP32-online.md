@@ -21,7 +21,7 @@ In order to flash them into your ESP32 it needs to:
 7. After done, restart the devboard. For that either use EN button on the devboard or power off, power on the board.
 8. You should see the LED blinking.
 
-After done, you may click TERMINAL link on the web-page, which will take you to the Serial Terminal. Connect to your board. Restart the board again and you should see 
+After done, you may click [TERMINAL link](https://serial.huhn.me/) on the web-page, which will take you to the Serial Terminal. Connect to your board. Restart the board again and you should see 
 ```
 Starting in normal mode
 bt_address = ''
