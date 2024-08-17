@@ -12,14 +12,14 @@ Notice, how file names contain order(A, B, C, D) as well as address(0x1000, 0x80
 ```
 
 In order to flash them into your ESP32 it needs to:
-0. Download the bin files.
-1. Connect your devboard to USB port of your computer.
-2. Open https://esp.huhn.me/
-3. Click Connect.
-4. Once connected, you'll see 4 slots for address and file upload button. Select files matching address to filename.
-5. Click PROGRAM.
-6. After done, restart the devboard. For that either use EN button on the devboard or power off, power on the board.
-7. You should see the LED blinking.
+1. Download the bin files.
+2. Connect your devboard to USB port of your computer.
+3. Open https://esp.huhn.me/
+4. Click Connect.
+5. Once connected, you'll see 4 slots for address and file upload button. Select files matching address to filename.
+6. Click PROGRAM.
+7. After done, restart the devboard. For that either use EN button on the devboard or power off, power on the board.
+8. You should see the LED blinking.
 
 After done, you may click TERMINAL link on the web-page, which will take you to the Serial Terminal. Connect to your board. Restart the board again and you should see 
 ```
