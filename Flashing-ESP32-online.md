@@ -1,6 +1,6 @@
 Prior to version 0.2.0 PS4RC required users to install Arduino IDE to compile and upload the code into ESP32. 
 
-And since 0.2.0 it's possible to do it online without a need to install additional software on the computer. In github release you may find a set of 4 binary files like these:
+And since 0.2.0 it's possible to do it online without a need to install additional software on the computer. In [github release](https://github.com/serg-bloim/ps4rc/releases/latest) you may find a set of 4 binary files like these:
 ```
 ps4rc_0.2.1_sbus_partA_0x1000.bin
 ps4rc_0.2.1_sbus_partB_0x8000.bin
